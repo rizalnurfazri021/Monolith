@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#F0F0F4"/>
+  <rect x="40" y="40" width="520" height="720" fill="none" stroke="#C6C6CA" stroke-width="1"/>
+  <g transform="translate(300,370)" fill="none" stroke="#1C1B1B" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-70,-130 L-32,-155 L0,-130 L32,-155 L70,-130 L125,-85 L105,15 L75,5 L75,115 L-75,115 L-75,5 L-105,15 L-125,-85 Z" fill="#141313"/>
+    <line x1="0" y1="-130" x2="0" y2="115" stroke="#C6C6CA" stroke-width="2"/>
+    <rect x="-75" y="95" width="150" height="20" fill="#1C1D1F" stroke="#45474A" stroke-width="1"/>
+  </g>
+  <text x="300" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#1C1B1B" letter-spacing="2">RICK OWENS</text>
+  <text x="300" y="682" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5F" letter-spacing="3">CALFSKIN BLOUSON — AW26</text>
+</svg>
